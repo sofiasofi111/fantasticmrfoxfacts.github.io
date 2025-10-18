@@ -1,0 +1,16 @@
+body {
+    background-color: #faf3e0;
+    font-family: Arial, sans-serif;
+    color: #2b1f0f;
+    text-align: center;
+    margin-top: 80px;
+}
+
+h1 {
+    color: #b16e21;
+    transition: transform 0.3s ease;
+}
+ 
+h1:hover {
+    transform: scale(1.1);
+}

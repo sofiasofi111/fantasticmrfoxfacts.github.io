@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Fantastic Mr. Fox </title>
+  <style>
+    html {
+      scroll-behavior: smooth;S
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #3b2f1e;
+      background-color: #fff8e1;
+      text-align: center;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #6b4519;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      color: #6e4516;
+      max-width: 800px;
+    }
+
+    button {
+      background-color: #663907;
+      color: rgb(187, 179, 173);
+      border: none;
+      border-radius: 12px;
+      padding: 20px 40px;
+      font-size: 1.5rem;
+      cursor: pointer;
+      margin: 20px 0;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    button:hover {
+      background-color: #683607;
+      transform: scale(1.05);
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 300px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+    
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    #slide2 {
+      background-color: #b18451;
+      overflow-y: auto;
+    }
+
+    #slide2 .facts {
+      max-width: 900px;
+      text-align: left;
+    }
+
+    #slide2 .facts img {
+      width: 200px;
+      margin: 10px;
+    }
+
+  </style>
+</head>
+<body>
+  <section id="slide1">
+    <h1>Fantastic Mr.Fox</h1>
+    <p>Добро пожаловать на мини-сайт о мультфильме Fantastic Mr. Fox!  
+       Здесь ты можешь узнать много интересного об этом мультфильме.</p>
+    <button><a href="#slide2" style="color:white; text-decoration:none;">Нажми меня</a></button>
+    <div class="gallery">
+      <img src="chik mr fox.jpg" alt="Мистер Фокс">
+      <img src="https://wallpaper.forfun.com/fetch/ca/ca90463d6cb7718a049b1462e5e7cfbb.jpeg" alt="Сцена 2">
+      <img src="https://media.vanityfair.com/photos/54cc0412998d4de83ba48a40/master/w_2560%2Cc_limit/image.jpg" alt="Сцена 3">
+    </div>
+  </section>
+<section id="slide2">
+  <h1>Факты о кукольном мультфильме Бесподобный мистер Фокс</h1>
+  <div class="side-gallery-container">
+    <img src="mr fox em.jpg" alt="Мистер Фокс" class="side-img">
+    <div class="side-text">
+      <p><strong>Волк:</strong> Мотив волка. Финальная встреча мистера Фокса с волком символична. Дикий волк не разговаривает, потому что является воплощением дикой природы, а разговор мистера Фокса с ним — это диалог между его цивилизованным «я» и дикой лисьей сущностью.</p>
+      <p><strong>Цветовая гамма:</strong> Цветовая гамма фильма не случайна. В фильме преобладают осенние цвета (желтый, оранжевый, коричневый), а синего и зеленого практически нет. Синий костюм Кристофферсона, кузена Эша, был сделан намеренно, чтобы подчеркнуть, что он «чужой».</p>
+      <p><strong>Использование ругательств:</strong> Вместо настоящих ругательств персонажи использовали забавные фразы, содержащие слово «ругань».</p>
+      <p><strong>Настоящая шерсть:</strong> Режиссер Уэс Андерсон использовал для кукол настоящую шерсть животных. Несмотря на то, что шерсть неестественно «развевалась» из-за движений кукловодов, это было намеренное художественное решение.</p>
+      <p><strong>Ручная работа:</strong> В фильме практически полностью использована покадровая анимация ручной работы. Только одна сцена использовала компьютерную графику, а всего было создано и использовано 535 уникальных кукол.</p>
+      <p><strong>Отсылка к Рональду Далю:</strong> Поза, в которой мистер Фокс сидит в кресле, — это дань уважения писателю Роальду Далю, автору книги. Он писал свои истории, сидя в кресле с доской на подлокотниках. Кроме того, Уэс Андерсон написал большую часть сценария в доме Даля в Англии, где ему удалось вдохновиться обстановкой и бытом писателя.</p>
+    </div>
+    <div class="side-img-column">
+        <img src="mr fox ho.jpg" alt="Правая 1">
+      <img src="mr fox vor.jpg" alt="Правая 2">
+      <img src="hristofer.jpg" alt="Правая 3">
+      <img src="ash.jpg" alt="Правая 4">
+      <img src="agnes.jpg" alt="Правая 5">
+    </div>
+  </div>
+
+  <button onclick="document.getElementById('slide1').scrollIntoView({behavior:'smooth'});">Назад</button>
+</section>
+
+<style>
+.side-gallery-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.side-img-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Левая колонка */
+.left-column img {
+  width: 150px;
+  border-radius: 25px;
+  transition: transform 0.3s ease;
+}
+
+.left-column img:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+/* Правая колонка */
+.right-column img {
+  width: 150px;
+  border-radius: 35px;
+  transition: transform 0.3s ease;
+}
+
+.right-column img:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+.right-column img:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+.side-img-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.side-img-column img {
+  width: 150px;
+  border-radius: 35px;
+}
+
+.side-text {
+  max-width: 500px;
+  text-align: left;
+}
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #d97706;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #eab308;
+}
+</style>
+<section id="slide3">
+    <style>
+/* Фон слайда */
+#slide3 {
+  background-color: #523e2a; /* светло-оранжевый фон */
+  padding: 20px;
+}
+
+/* Цвет текста */
+.side-text {
+  color: #333333; /* тёмно-серый текст */
+  background-color: #e4d0c1dc; /* светлый фон блока текста */
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* Цвет заголовка */
+#slide3 h1 {
+  color: #ca7513; /* оранжевый заголовок */
+}
+
+/* Кнопка */
+button {
+  background-color: #d97706;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #eab308;
+}
+</style>
+  <style>
+button:hover {
+  background-color: #eab308;
+}
+</style>
+  <h1>Дополнительные факты о Бесподобном мистере Фоксе</h1>
+
+  <div class="side-gallery-container">
+    <div class="side-img-column left-column">
+      <img src="diva.jpg" alt="Левая 1">
+      <img src="apple.jpg" alt="Левая 2">
+      <img src="ispug.jpg" alt="Левая 3">
+    </div>
+    <div class="side-text">
+      <p><strong>Костюмы:</strong>Костюмы в «Бесподобном мистере Фоксе» — это выполненная вручную для кукол, 
+        тщательно детализированная миниатюрная одежда, отражающая личный стиль режиссёра Уэса Андерсона,
+         они соответствуют характерам персонажей.</p>
+      <p><strong>Прощание с Генри Селиком:</strong> Изначально режиссёром мультфильма был утверждён Генри Селик, известный по фильму «Кошмар перед Рождеством».
+         Однако он покинул проект и занялся экранизацией «Коралины» Нила Геймана, открыв дорогу Уэсу Андерсону</p>
+      <p><strong>Сценография:</strong> Сценография в «Бесподобном мистере Фоксе» — это шедевр покадровой анимации, где каждая миниатюрная деталь, от тщательно
+         проработанных декораций до продуманной цветовой палитры, создаёт уникальный визуальный стиль. Он погружает зрителя в уютный, но при этом насыщенный приключениями
+          мир Уэса Андерсона..</p>
+         <p><strong>Идея с черникой: </strong>Сцена, где мистер Фокс использует чернику с транквилизатором, была заимствована из другой книги Роальда
+             Даля — «Дэнни — чемпион мира». Вдова писателя, Лисси Даль, дала на это разрешение.</p>
+        <p><strong>Странные тексты персонажей:</strong> В саундтреке есть песни с текстами, которые на первый взгляд кажутся бессмысленными. 
+            Их специально написали такими, чтобы создать ощущение потустороннего и слегка абсурдного мира. Одну из этих песен вы можете послушать: </p>
+        </div>
+    <div class="side-img-column right-column">
+        <img src="mmm.jpg" alt="Правая 1">
+      <img src="agro.jpg" alt="Правая 2">
+      <img src="mili.jpg" alt="Правая 3">
+    </div>
+  </div>
+</div>
+          <!-- Музыкальный плеер -->
+<div class="music-player">
+  <audio controls>
+    <source src="Fantastic Mr. Fox AKA Peteys Song.mp3" type="audio/mpeg">
+    Ваш браузер не поддерживает аудио.
+  </audio>
+    <style>
+.music-player {
+  margin-top: 30px; /* отступ сверху 30px */
+  margin-bottom: 15px; /* отступ снизу, если нужно */
+}
+  </style>
+</div>
+    <button onclick="document.getElementById('slide2').scrollIntoView({behavior:'smooth'});">Назад</button>
+    <style>
+/* Контейнер с текстом и картинками */
+.side-gallery-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.side-img-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+<style>
+/* Контейнер с текстом и картинками */
+.side-gallery-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.side-img-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Левая колонка */
+.left-column img {
+  width: 250px;
+  border-radius: 25px;
+  transition: transform 0.3s ease;
+}
+
+.left-column img:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+/* Правая колонка */
+.right-column img {
+  width: 260px;
+  border-radius: 35px;
+  transition: transform 0.3s ease;
+}
+
+.right-column img:hover {
+  transform: scale(1.05) translateY(-5px);
+}
+
+/* Текст по центру */
+.side-text {
+  max-width: 500px;
+  text-align: left;
+}
+</section>
